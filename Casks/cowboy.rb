@@ -1,8 +1,8 @@
 cask "cowboy" do
-  version "4.1.0"
-  sha256 "937b1da4663ad61d4140b6332e8760f619ad61ad5b00e82fbabddca95f18027b"
+  version "4.2.0"
+  sha256 "71e13569e12778259dfc2eb07331c19bf5b939ee67b4035a9af7d419b3d7d02f"
 
-  url "https://github.com/iamsachin/cowboy/releases/download/v4.1.0/Cowboy_4.1.0_aarch64.dmg"
+  url "https://github.com/iamsachin/cowboy/releases/download/v4.2.0/Cowboy_4.2.0_aarch64.dmg"
   name "Cowboy"
   desc "Track and analyze AI coding agent activity across all your projects"
   homepage "https://github.com/iamsachin/cowboy"
